@@ -1,0 +1,38 @@
+# Compiled binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/dist/
+
+# Test binaries and coverage output
+*.test
+*.out
+coverage.txt
+
+# Dependency vendoring (not used here; every service resolves via go.mod)
+vendor/
+
+# Environment files
+.env
+.env.local
+*.env
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local-only, non-canonical documentation copies (translations, personal notes).
+# The project's canonical docs are in English and live in git; anything
+# matching this pattern is a local convenience copy and is intentionally
+# never committed.
+README.*.md
+!README.md
